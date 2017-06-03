@@ -1,7 +1,7 @@
 # Vanilla file format specifications
 
 * [[.iam]]
-* [[.prm]] - model files, Cesar already documented them here
+* [[.prm]] - model files
 * [[.txc]] - texture files, we can already extract them
 * [[.ucm]] - mission files, with all spawn points, scripts, everything
 * [[.lgt]] - they store lights positions and colors
