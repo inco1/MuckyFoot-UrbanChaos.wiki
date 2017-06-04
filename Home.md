@@ -4,5 +4,5 @@ Welcome to the MuckyFoot-UrbanChaos wiki!
 
 Editors:
 * [[Main Editor|Editor]]
-* [[Light Editor|ledit]]
+* [[Lighting Editor|ledit]]
 * [[Ground Editor|gedit]]
