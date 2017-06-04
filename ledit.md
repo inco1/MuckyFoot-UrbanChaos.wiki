@@ -1,0 +1,1 @@
+_Ledit_ folder contains a probably standalone and real-time lighting editor. It seems like it was fully 3D, with camera movement.
