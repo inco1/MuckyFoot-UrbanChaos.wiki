@@ -7,3 +7,7 @@
 * MapEdMode - map editor, most likely uses _MapEdTab.cpp_. Contains 3 axis, vertical slider, painting, block marking, copying blocks, WibbleMap?, making the map flat, editing rooftops and textures
 * HmMode - _A simple editor for putting HM stuff around prims_. Used for Hypermatter objects
 * SewerMode - used to create not only sewers but also all building interiors. _sewertab.cpp_ contains options referencing staircase, building types, storeys, etc. Also used for cables, ladders and fences
+
+No longer used and commented out in the original code:
+* ColMode - _ColTab.cpp_, used for collision maps
+* MapMode - probably replaced with MapEdMode
